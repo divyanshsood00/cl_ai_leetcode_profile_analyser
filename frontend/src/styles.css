@@ -1,0 +1,50 @@
+:root {
+  font-family: "ui-sans-serif", "system-ui", sans-serif;
+  line-height: 1.5;
+  color: #131722;
+  background: linear-gradient(160deg, #f5f8ff 0%, #ffffff 55%, #eef3ff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 640px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border: 1px solid #d6def7;
+  border-radius: 12px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+button {
+  width: fit-content;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  background: #245cff;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+input {
+  border: 1px solid #b9c7f2;
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+}
